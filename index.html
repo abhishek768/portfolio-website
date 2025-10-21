@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhishek negi — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Abhishek negi - web developer" />
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Abhishek<span>Negi</span></a>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="menu-btn" class="menu-btn" aria-label="Open Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Abhishek negi</span></h1>
+        <p>I'm a Front-end Developer building responsive and accessible web experiences.
+        I specialize in HTML, CSS, JavaScript and modern frameworks.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">See my work</a>
+          <a class="btn btn-outline" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/profile.jpg" alt="Abhishek negi profile">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I create clean, efficient and accessible front-end code. I enjoy solving UI problems and learning new tech. Currently focused on building projects with vanilla JavaScript and React.</p>
+          <ul class="info-list">
+            <li><strong>Location:</strong> India</li>
+            <li><strong>Experience:</strong> 2+ years</li>
+            <li><strong>Email:</strong> negia6093@gmail.com</li>
+          </ul>
+          <a class="btn" href="#contact">Hire me</a>
+        </div>
+        <div class="about-skills">
+          <h3>What I do</h3>
+          <div class="skill">HTML &amp; CSS <span class="skill-bar" style="--val:90%"></span></div>
+          <div class="skill">JavaScript <span class="skill-bar" style="--val:80%"></span></div>
+          <div class="skill">React <span class="skill-bar" style="--val:75%"></span></div>
+          <div class="skill">UI/UX <span class="skill-bar" style="--val:70%"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/project1.jpg" alt="Project 1">
+          <div class="project-content">
+            <h3>Project One</h3>
+            <p>A responsive Portfolio page built with HTML, CSS and vanilla JS.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-sm">View</a>
+              <a href="#" class="btn btn-sm btn-outline">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/project2.jpg" alt="Project 2">
+          <div class="project-content">
+            <h3>Project Two</h3>
+            <p>An e-commerce mock built using React and context API.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-sm">View</a>
+              <a href="#" class="btn btn-sm btn-outline">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">Git</div>
+        <!-- <div class="skill-card">Figma</div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>Want to work together? Send me a message.</p>
+          <ul class="contact-info">
+            <li>Email: negia6093@gmail.com</li>
+            <li>Phone: +91 6398814442</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Abhishek negi. All rights reserved.</p>
+      <div class="social">
+        <!-- <a href="#" aria-label="Twitter">Twitter</a> -->
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
